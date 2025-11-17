@@ -1,0 +1,17 @@
+body[data-theme='light'] {
+  background-color: #f9f9f9;
+  color: #222;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body[data-theme='dark'] {
+  background-color: #121212;
+  color: #f1f1f1;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app {
+  text-align: center;
+  min-height: 100vh;
+  padding: 20px;
+}
